@@ -1,65 +1,69 @@
-# Hi, I'm Srinivas Vemula 
+# Hi, I'm Srinivas Vemula
 
-I am a **B.Tech Computer Science Engineering student** with a strong foundation in **programming, full stack development, and AI technologies**. I enjoy solving real-world problems through clean, scalable, and practical software solutions.
-
-I am particularly interested in **backend systems, full stack applications, and AI-powered solutions** that create meaningful impact.
+Software Engineer with a strong foundation in backend development, full stack engineering, and AI-powered applications. I enjoy designing and building scalable, reliable, and efficient software using modern technologies while continuously expanding my knowledge of distributed systems, cloud computing, and software architecture.
 
 ---
 
-##  What I’m Currently Doing
-- Working as a **Full Stack Developer Intern**
-- Building real-world applications using **Java, Python, Node.js, and modern web technologies**
-- Strengthening problem-solving and system design skills
-- Exploring **AI, cloud computing, and scalable backend architectures**
+## Currently
+
+- Software Development Intern
+- Building applications using Java, Python, Node.js, Express.js, FastAPI, and React
+- Strengthening backend development, system design, and problem-solving skills
+- Exploring AI, cloud computing, and scalable software architectures
 
 ---
 
-##  Technical Skills
+## Technical Skills
 
-**Programming Languages**
-- Java, Python, JavaScript, TypeScript
+### Programming Languages
+- Java
+- Python
+- JavaScript
+- TypeScript
 
-**Backend & Frameworks**
-- Node.js, Spring Boot, FastAPI, Django
+### Backend
+- Node.js
+- Express.js
+- FastAPI
+- Django
 
-**Frontend**
-- HTML, CSS, React
+### Frontend
+- React
+- HTML
+- CSS
 
-**Databases & Tools**
-- API Integration, Database Management
-- ServiceNow, Power BI, Excel
-
-**Cloud & Platforms**
-- Google Cloud (Foundations)
+### Databases & Tools
+- MySQL
+- REST APIs
 - Git & GitHub
+- ServiceNow
+- Power BI
+- Excel
+
+### Cloud
+- Google Cloud Platform (Foundations)
 
 ---
 
-## 🎓 Education
-- **B.Tech in Computer Science Engineering**  
-  St. Peters Engineering College (2022 – 2026)
+## Education
+
+**Bachelor of Technology in Computer Science Engineering**  
+St. Peter's Engineering College (2022 – 2026)
 
 ---
 
-##  Certifications
-- **ServiceNow Certified System Administrator**
-- **Google Cloud Computing Foundations**
+## Certifications
+
+- ServiceNow Certified System Administrator (CSA)
+- ServiceNow Certified Application Developer (CAD)
+- Google Cloud Computing Foundations
 
 ---
 
-##  What You’ll Find Here
-This GitHub profile contains:
-- Java programs and problem-solving practice
-- Full stack and backend-focused learning work
-- Experiments with AI and cloud technologies
-- Continuous learning and incremental improvements
+## Connect
 
----
+**GitHub**  
+https://github.com/srinivasvemula5
 
-##  Connect With Me
-- **GitHub:** https://github.com/srinivasvemula5  
-- **LinkedIn:** https://www.linkedin.com/in/srinivas-vemula-708a37342  
-
----
-
-⭐ Always learning. Always building.
+**LinkedIn**  
+https://www.linkedin.com/in/srinivas-vemula-
