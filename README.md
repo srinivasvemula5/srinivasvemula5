@@ -11,11 +11,29 @@ Software Engineer with a strong foundation in **backend development, full stack 
 
 ## Technical Skills
 
-**Languages:** Java · Python · JavaScript · TypeScript
-**Backend:** Node.js · Express.js · FastAPI · Django
-**Frontend:** React · HTML · CSS
-**Databases & Tools:** MySQL · REST APIs · Git & GitHub · ServiceNow · Power BI · Excel
-**Cloud:** Google Cloud Platform (Foundations)
+**Languages**
+
+* Java · Python · JavaScript · TypeScript
+
+**Backend Development**
+
+* Node.js · Express.js · FastAPI · Django · REST APIs
+
+**Frontend Development**
+
+* React · HTML · CSS
+
+**Databases**
+
+* MySQL
+
+**Tools & Platforms**
+
+* Git · GitHub · ServiceNow · Power BI · Excel
+
+**Cloud**
+
+* Google Cloud Platform (Foundations)
 
 ## Education
 
