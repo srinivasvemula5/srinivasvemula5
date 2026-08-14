@@ -1,44 +1,26 @@
 # Hi, I'm Srinivas Vemula 👋
 
-Software Engineer with a strong foundation in **backend development, full stack engineering, and AI-powered applications**. I enjoy building scalable, reliable, and efficient software while continuously exploring distributed systems, cloud computing, and software architecture.
+Software Engineer with a strong foundation in **backend development, full stack engineering, and AI-powered applications**. I enjoy building scalable and efficient software while exploring distributed systems, cloud computing, and software architecture.
 
 ## Currently
 
 * Software Development Intern
-* Building applications with **Java, Python, Node.js, Express.js, FastAPI, and React**
+* Building with **Java, Python, Node.js, Express.js, FastAPI, and React**
 * Strengthening **backend development, system design, and problem-solving**
-* Exploring **AI, cloud computing, and scalable software architectures**
+* Exploring **AI, cloud computing, and scalable architectures**
 
 ## Technical Skills
 
-**Languages**
-
-* Java · Python · JavaScript · TypeScript
-
-**Backend Development**
-
-* Node.js · Express.js · FastAPI · Django · REST APIs
-
-**Frontend Development**
-
-* React · HTML · CSS
-
-**Databases**
-
-* MySQL
-
-**Tools & Platforms**
-
-* Git · GitHub · ServiceNow · Power BI · Excel
-
-**Cloud**
-
-* Google Cloud Platform (Foundations)
+* **Languages:** Java, Python, JavaScript, TypeScript
+* **Backend:** Node.js, Express.js, FastAPI, Django, REST APIs
+* **Frontend:** React, HTML, CSS
+* **Databases:** MySQL
+* **Tools:** Git, GitHub, ServiceNow, Power BI, Excel
+* **Cloud:** Google Cloud Platform (Foundations)
 
 ## Education
 
-**B.Tech in Computer Science Engineering**
-St. Peter's Engineering College · 2022–2026
+**B.Tech in Computer Science Engineering** — St. Peter's Engineering College (2022–2026)
 
 ## Certifications
 
@@ -48,5 +30,5 @@ St. Peter's Engineering College · 2022–2026
 
 ## Connect
 
-**GitHub:** [srinivasvemula5](https://github.com/srinivasvemula5)
-**LinkedIn:** [Srinivas Vemula](https://www.linkedin.com/in/srinivas-vemula-/)
+* **GitHub:** [srinivasvemula5](https://github.com/srinivasvemula5)
+* **LinkedIn:** [Srinivas Vemula](https://www.linkedin.com/in/srinivas-vemula-/)
