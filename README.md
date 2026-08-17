@@ -1,4 +1,4 @@
-# Hi, I'm Srinivas Vemula
+# Hey, I'm Srinivas Vemula
 
 Software Engineer with a strong foundation in **backend development, full stack engineering, and AI-powered applications**. I enjoy building scalable and efficient software while exploring distributed systems, cloud computing, and software architecture.
 
