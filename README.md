@@ -31,5 +31,5 @@ Software Engineer with a strong foundation in **backend development, full stack 
 ## Connect
 
 * **GitHub:** [srinivasvemula5](https://github.com/srinivasvemula5)
-* **LinkedIn:** [Srinivas Vemula](www.linkedin.com/in/srinivasvemula-)
+* **LinkedIn:** [Srinivas Vemula](https://www.linkedin.com/in/srinivasvemula-)
 * **Email:** [srinivasvemula505@gmail.com](mailto:srinivasvemula505@gmail.com)
